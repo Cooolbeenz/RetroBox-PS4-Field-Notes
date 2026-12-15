@@ -54,7 +54,9 @@ The refresh rate describes the TV signal. No sustained frame-rate measurement wa
 
 ## Share a result
 
-If you’ve tested a similar setup, open an issue with the console model, Linux build, game revision, software versions, scene and what you saw and heard. Include what failed. Please leave out raw logs, personal details, network addresses, game files and saves.
+If you’ve tested a similar setup, [open a report](https://github.com/Cooolbeenz/RetroBox-PS4-Field-Notes/issues/new/choose) with the console model, Linux build, game revision, software versions, scene and what you saw and heard. Include what failed. Please leave out raw logs, personal details, network addresses, game files and saves.
+
+See [how to contribute](CONTRIBUTING.md) for an example and a privacy checklist.
 
 ## Credits and scope
 
@@ -64,3 +66,7 @@ If you’ve tested a similar setup, open an issue with the console model, Linux 
 - [Libretro and SwanStation contributors](https://github.com/libretro/swanstation) provide the emulated PS1 route.
 
 RetroBox contributed the session integration, fallback and testing described here. No game data, generated game code, BIOS, saves, third-party binaries or installation image are included. See the [full acknowledgements](CREDITS.md).
+
+---
+
+Made with ❤️ and questionable amounts of tea.
