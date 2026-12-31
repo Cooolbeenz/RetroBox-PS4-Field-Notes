@@ -10,13 +10,13 @@ RetroBox started with a PS4 Pro, a TV and a green-tinted Linux desktop. Today th
 
 **[Game compatibility](COMPATIBILITY.md) · [Native games](NATIVE-GAMES.md) · [Roadmap](ROADMAP.md) · [Credits](CREDITS.md)**
 
-> **Field notes and artwork only.** The working build remains private. These results come from one PS4 Pro. There is no installer or game download.
+> **Technical Preview 1.0** documents our work on one PS4 Pro. This repository contains field notes and artwork. The working build remains private, and there’s no installer or game download. RetroBox 1.0 is a planned software release.
 
 ## From the sofa
 
 - **Find a game.** Browse by console, press Triangle to search with the on-screen keyboard or let Shuffle pick for you.
-- **Keep a shortlist.** Press Square to save a favourite, or open Recent to pick up where you left off.
-- **Choose how to play.** Selected PlayStation games offer both Original and Native. Each keeps its own saves.
+- **Keep a shortlist.** Press Square to save a favourite, or open Recent to relaunch a game you played recently.
+- **Choose how to play.** Selected PlayStation games and Mario Kart 64 offer both Original and Native. Each route keeps its own saves. If a save appears to be missing, check which route you used last.
 
 ## Meet RetroBoy
 

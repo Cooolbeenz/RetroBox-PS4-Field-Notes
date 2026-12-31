@@ -4,7 +4,7 @@
 
 ## What we tested
 
-PS4 Pro with a Baikal southbridge, Sony BRAVIA TV, PS4 on HDMI 2, unused HDMI 1, 1080p at 60 Hz and a direct framebuffer menu. The preserved system used kernel 7.1.7, build 63. Earlier observations span multiple builds. We have no comparison yet on a second TV or console.
+We tested one PS4 Pro with a Sony BRAVIA TV at 1080p and 60 Hz. The console used HDMI 2, HDMI 1 was unused and the menu drew directly to the framebuffer. The preserved system ran kernel 7.1.7, build 63. Boot diagnostics for that build identified a Belize-family southbridge. The exact revision remains uncertain. Earlier observations span several builds. We have not compared a second TV or console.
 
 ## Start with the least disruptive check
 

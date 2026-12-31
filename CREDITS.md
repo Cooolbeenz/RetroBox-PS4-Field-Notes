@@ -6,7 +6,7 @@ These acknowledgements cover the current field notes. The people and projects be
 | --- | --- |
 | [rtyker and contributors to PS4 Linux Baikal](https://github.com/rtyker/ps4-linux-baikal) | The kernel and distribution work we built on, including the documented 1080p HDMI reconnect behaviour. See the project’s [release notes and contributor credits](https://github.com/rtyker/ps4-linux-baikal/blob/HEAD/RELEASE_NOTES.md). |
 | [PS4 Linux Loader contributors](https://github.com/ps4-linux/ps4-linux-loader) | Work on the handoff to Linux that made testing on the console possible. |
-| [DionKill and PS4 Linux Tutorial contributors](https://github.com/DionKill/ps4-linux-tutorial) | The troubleshooting reference linked in the guide, including other causes of a missing picture. |
+| [DionKill and PS4 Linux Tutorial contributors](https://github.com/DionKill/ps4-linux-tutorial) | Installation and troubleshooting guidance, including how to investigate missing display output. |
 | [Linux kernel contributors](https://www.kernel.org/), [systemd contributors](https://systemd.io/) and [Arch Linux contributors](https://archlinux.org/) | The operating system, display interfaces, service management and diagnostic tools behind the tests. |
 
 ## What we observed
